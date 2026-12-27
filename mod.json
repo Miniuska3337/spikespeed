@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091" },
+    "id": "gracz.spikespeed",
+    "name": "Spike Speed",
+    "version": "v1.0.0",
+    "developer": "gracz",
+    "description": "Skok zwalnia gre, przeskoczony kolec ja przyspiesza."
+}
